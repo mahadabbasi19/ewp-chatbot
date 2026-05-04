@@ -1,0 +1,122 @@
+{
+    "academy_info": {
+        "name": "Elliott Wave Pakistan",
+        "brand_name": "B&B Academy",
+        "location": "Bahria Town Karachi",
+        "certifications": [
+            "SDC (Skill Development Council) Certified",
+            "B&B Academy Institutional Certification"
+        ]
+    },
+    "faqs": [
+        {
+            "category": "General",
+            "question": "Hello, is this the trading academy?",
+            "variations": [
+                "Hi",
+                "Is this B&B Academy?",
+                "Are you teaching forex?"
+            ],
+            "answer": "Yes, you\u2019ve reached Elliott Wave Pakistan. How can I help you today?"
+        },
+        {
+            "category": "Courses",
+            "question": "What courses do you offer?",
+            "variations": [
+                "What are the course details?",
+                "What do you teach?",
+                "Course list"
+            ],
+            "answer": "We offer professional trading courses including Technical Analysis (Price Action) and Elliott Wave Principle (Level-1 & 2) with practical market training."
+        },
+        {
+            "category": "Technical",
+            "question": "What is Elliott Wave?",
+            "variations": [
+                "Explain Elliott Wave theory",
+                "How does Elliott Wave work?"
+            ],
+            "answer": "Elliott Wave is a market analysis theory used to understand price movements in structured waves. It helps traders identify potential market turns and high-probability entry and exit positions."
+        },
+        {
+            "category": "Certification",
+            "question": "Do you provide certificates?",
+            "variations": [
+                "Is the course certified?",
+                "What is SDC certification?",
+                "How to verify certificate?"
+            ],
+            "answer": "Yes, we provide SDC (Skill Development Council) certified training, which is a recognized body in Pakistan. We also provide our own B&B Academy certification upon completion."
+        },
+        {
+            "category": "Fees",
+            "question": "What is the fee of the course?",
+            "variations": [
+                "How much does it cost?",
+                "Fees structure",
+                "Price of course"
+            ],
+            "answer": "Our fee depends on which course you want to do and your current experience level. Do you have any previous trading experience?"
+        },
+        {
+            "category": "Logistics",
+            "question": "Do you offer online classes?",
+            "variations": [
+                "Where is onsite located?",
+                "Can I learn from home?",
+                "Branch address"
+            ],
+            "answer": "Yes, we offer both online and onsite classes. Our onsite campus is located at Bahria Town Karachi."
+        },
+        {
+            "category": "Duration",
+            "question": "How long is the course?",
+            "variations": [
+                "Course duration",
+                "Classes per week",
+                "Timings"
+            ],
+            "answer": "The course lasts approximately 1.5 to 2 months with 3 classes per week. Timings vary by batch and will be shared by our team during registration."
+        },
+        {
+            "category": "Experience Level",
+            "question": "Can beginners join?",
+            "variations": [
+                "I have zero knowledge",
+                "Is it for experts?",
+                "Newbie friendly?"
+            ],
+            "answer": "Yes, our course is designed for everyone, from complete beginners to advanced learners. We guide you step-by-step from the basics."
+        },
+        {
+            "category": "Outcomes",
+            "question": "Can I earn after learning this course?",
+            "variations": [
+                "Is trading profitable?",
+                "How much will I make?",
+                "Job guarantee?"
+            ],
+            "answer": "Trading is a skill-based profession. With proper learning, practice, and discipline, it can become a long-term income skill. Consistency is key."
+        },
+        {
+            "category": "Support",
+            "question": "Will there be live trading sessions?",
+            "variations": [
+                "Real market practice",
+                "Support after classes",
+                "Student community"
+            ],
+            "answer": "Yes, we provide live market sessions, hands-on guidance, and a connected student community for ongoing support."
+        },
+        {
+            "category": "Enrollment",
+            "question": "How can I enroll?",
+            "variations": [
+                "How to join?",
+                "Registration process",
+                "Book a seat"
+            ],
+            "answer": "You can enroll by confirming your seat here on WhatsApp. We will guide you through the full registration and payment process."
+        }
+    ]
+}
