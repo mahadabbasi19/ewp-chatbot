@@ -5,7 +5,8 @@ Flask backend + Semantic FAQ matching (sentence-transformers)
 
 import re
 import numpy as np
-from flask import Flask, render_template_string, request, jsonify
+from flask import Flask, render_template_string, request, jsonify, Response
+from twilio.twiml.messaging_response import MessagingResponse
 from sentence_transformers import SentenceTransformer, util
 
 # ── 1. KNOWLEDGE BASE ─────────────────────────────────────────────────────────
@@ -304,6 +305,16 @@ def chat():
     if not user_msg:
         return jsonify({"reply": "Please type your question. 😊"})
     return jsonify({"reply": get_reply(user_msg)})
+
+@app.route("/whatsapp", methods=["POST"])
+def whatsapp():
+    user_msg = request.form.get("Body", "").strip()
+    reply = get_reply(user_msg)
+    # Remove markdown formatting for WhatsApp plain text
+    reply = reply.replace("*", "")
+    resp = MessagingResponse()
+    resp.message(reply)
+    return Response(str(resp), mimetype="application/xml")
 
 # ── 5. ENTRY POINT ─────────────────────────────────────────────────────────────
 
